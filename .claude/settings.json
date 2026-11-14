@@ -1,0 +1,6 @@
+{
+  "enabledPlugins": {
+    "graphify@cisco-skills": true,
+    "multi-reviewer-patterns@cisco-skills": true
+  }
+}
